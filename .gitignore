@@ -1,0 +1,19 @@
+.venv/
+env/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local CSVs (if large/private)
+*.csv
+
+# IDE folders
+.vscode/
+.idea/
+
